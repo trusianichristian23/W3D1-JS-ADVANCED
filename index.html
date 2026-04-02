@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Marketplace</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .selected-card { border: 3px solid #198754 !important; }
+        #cart-list { list-style: none; padding: 0; }
+        .cart-item { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 5px; }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-dark mb-4">
+        <div class="container">
+            <span class="navbar-brand">LibriShop</span>
+            <input type="text" id="search-input" class="form-control w-50" placeholder="Cerca un libro (min. 3 caratteri)...">
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 order-md-2 mb-4">
+                <div class="card sticky-top" style="top: 20px;">
+                    <div class="card-body">
+                        <h5 class="card-title">Carrello (<span id="cart-count">0</span>)</h5>
+                        <ul id="cart-list"></ul>
+                        <button class="btn btn-danger btn-sm w-100 mt-3" onclick="emptyCart()">Svuota Carrello</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-8 order-md-1">
+                <div id="books-container" class="row row-cols-1 row-cols-md-2 g-4">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
